@@ -9,7 +9,6 @@ pages = [
             icon="🚪", default=True),
     st.Page("birthday_page.py", title="Задача про дні народження",
             icon="🎂"),
-    st.Page("theory_page.py", title="Теорія і формули", icon="📘"),
 ]
 nav = st.navigation(pages)
 

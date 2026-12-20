@@ -22,8 +22,8 @@ streamlit run app.py
 `https://<назва>.streamlit.app`, його і здавати.
 
 ## Файли
-- `app.py`: головний файл, меню з трьох сторінок
+- `app.py`: головний файл, меню з двох сторінок
 - `monty_hall.py`, `birthday.py`: уся математика (симуляція і точні формули)
-- `monty_hall_page.py`, `birthday_page.py`, `theory_page.py`: сторінки інтерфейсу
+- `monty_hall_page.py`, `birthday_page.py`: сторінки інтерфейсу
 - `test_sim.py`: автотести, що симуляція збігається з теорією (`python -m pytest`)
 - `SHPARGALKA.md`: коротко про рішення і формули
